@@ -1,1 +1,3 @@
-Welcome to the array30 wiki!
+歡迎來到我的 Wiki 頁面，這裡儲存我在[Facebook 行列輸入法社團](https://www.facebook.com/groups/517104371955479/)所寫的行列輸入法相關教學文件，歡迎參考。
+
+本 Wiki 所有教學文件的版權歸本人所有，如希望引用或轉載，請與本人聯繫。
