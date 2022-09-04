@@ -3,7 +3,7 @@
 * gcin 中文輸入：這是 gcin 的全功能付費版本。
 * TW 中文輸入法 (gcinfree)：這是 gcin 的免費版本。
 
-<img width="350" src="https://github.com/gontera/array30/blob/master/pics/gplay_gcin.png"/>
+<img width="300" src="https://github.com/gontera/array30/blob/master/pics/gplay_gcin.png"/>
 
 ▲圖：Google Play 商店的搜尋畫面
 
