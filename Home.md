@@ -1,4 +1,6 @@
-歡迎來到我的 Wiki 頁面，這裡儲存我在 [Facebook 行列輸入法社團](https://www.facebook.com/groups/517104371955479/)所寫的行列輸入法相關教學文件，歡迎參考。
+歡迎來到 Wiki 頁面，這裡儲存本人在 [Facebook 行列輸入法社團](https://www.facebook.com/groups/517104371955479/)所寫的行列輸入法相關教學文件，歡迎參考。
+
+本 Wiki 所有教學文件的版權歸本人所有。如希望引用或轉載，請與本人聯繫。
 
 # 什麼是行列輸入法？
 行列輸入法是廖明德先生發明的高效率漢字輸入法，採用免費授權方式，所有人皆可自由、無限制地使用，不必擔心版權問題；有關行列輸入法的簡介，可參考[維基百科](https://zh.wikipedia.org/wiki/%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95)。廖明德先生在 Facebook 行列輸入法社團中，已對於行列輸入法的版權聲明如下：
@@ -14,5 +16,3 @@
 * [PTT 實業坊 Array 看板](https://www.ptt.cc/bbs/Array/index.html)，PTT BBS 的行列貼文板。
 
 為推廣行列輸入法，本人業依據行列輸入法官方釋出的對照表轉製為完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G 且相容於 Unicode 14.0 的 .cin 輸入法鍵碼表格，並已先後獲得 OpenVanilla、gcin、LIME、DIME 及 OkidoKey/Frankie 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
-
-本 Wiki 所有教學文件的版權歸本人所有。如希望引用或轉載，請與本人聯繫。
