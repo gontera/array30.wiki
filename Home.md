@@ -12,7 +12,7 @@
 # 網路推廣資源
 * [行列輸入法的家](https://www.facebook.com/array.com.tw)，這是行列輸入法官方 Facebook 粉絲團。
 * [行列輸入法的家（社團）](https://www.facebook.com/groups/517104371955479)，行列輸入法官方 Facebook 社團，與行列輸入法相關的意見、使用/學習心得以及有關問題都可張貼於此處，將有同好熱心回應。
-* [FISH UP 行列查碼](https://array30.misterfishup.com/)，為網友 FISH UP 製作，除提供詳盡的行列輸入法教學外，尚有實用的打字練習（含中文打字速度測試）及行列輸入法查碼等功能。無論您是行列輸入法的初學者或是有經驗的用戶，都是一定要進來參考的超讚網站。
+* [FISH UP 行列查碼](https://array30.misterfishup.com/)，為網友 FISH UP 製作，除詳盡解說行列輸入法解碼原理及示例等教學外，尚提供實用的打字練習專區（含中文打字速度測試）及行列輸入法查碼等功能。無論您是行列輸入法的初學者或是有經驗的用戶，都是一定要進來參考的超讚網站。
 * [PTT 實業坊 Array 看板](https://www.ptt.cc/bbs/Array/index.html)，PTT BBS 的行列貼文板。
 
 為推廣行列輸入法，本人業依據行列輸入法官方釋出的對照表轉製為完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G 且相容於 Unicode 14.0 的 .cin 輸入法鍵碼表格，並已先後獲得 OpenVanilla、gcin、LIME、DIME 及 OkidoKey/Frankie 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
