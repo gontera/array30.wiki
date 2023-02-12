@@ -8,11 +8,13 @@ LIME 雖年久失修且已自 Google Play 商店下架，但它仍然是受到�
 
 # 新版鍵碼表的下載網址
 * 行列30： [https://github.com/gontera/array30/tree/master/OkidoKey](https://github.com/gontera/array30/tree/master/OkidoKey) （建議採用 for OkidoKey 的鍵碼表，標準版檔名為 array30-OkidoKey-regular-0.xx.cin、大字集版檔名為 array30-OkidoKey-big-0.xx.cin）
-* 行列10： [https://github.com/gontera/array10/tree/master/LIME](https://github.com/gontera/array10/tree/master/LIME) （標準版檔名為 array10a-yyyymmdd.lime、大字集版檔名為 array10b-yyyymmdd.lime）
+* 行列10： [https://github.com/gontera/array10/tree/master/LIME](https://github.com/gontera/array10/tree/master/LIME) （標準版檔名為 array10a-yyyymmdd.lime、大字集版檔名為 array10b-yyyymmdd.lime、全字集版檔名為 array10c-yyyymmdd.lime）
+
+**註：行列30「大字集版」與行列10「全字集版」蒐錄的字集範圍（字數）相同。**
 
 # 匯入步驟
 
-1. 先下載新版鍵碼表，請擇一選擇下載「標準版」或「大字集版」。
+1. 先下載鍵碼表，請擇一選擇下載「標準版」、「大字集版」或「全字集版」。
 1. 進入 LIME，選擇欲匯入的輸入法（即行列30請選擇「行列」，行列10請選擇「行列10」），點取「移除輸入法資料表」。為了讓 LIME 徹底忘掉先前殘留的記憶值（以便全面導入新版鍵碼表的定義），我建議不勾選「備份輸入法選字喜好」。
 1. 再次點選進入欲匯入的輸入法（即「行列」或「行列10」），點取「匯入字根表」。
 1. 選擇方才於「步驟1.」所下載的新版鍵碼表，大功告成！
