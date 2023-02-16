@@ -1,7 +1,7 @@
 行列輸入法支援的鍵碼表仍持續更新中，在這一篇裡，將為您說明將最新版行列輸入法模組載入 gcin 的方法。
 
 # 下載 .gtab 輸入法模組
-首先進入本人 github 頁面的 [gcin 行列輸入法鍵碼表](https://github.com/gontera/array30/tree/master/gcin)（如圖 1），裡面有副檔名為 .gtab 的東西，就是最新版的行列輸入法模組。
+首先進入本人 github 頁面的 gcin [行列30](https://github.com/gontera/array30/tree/master/gcin)或[行列10](https://github.com/gontera/array10/tree/master/gcin)輸入法鍵碼表（如圖 1），裡面有副檔名為 .gtab 的東西，就是最新版的行列輸入法模組。
 
 <img width="750" src="https://github.com/gontera/array30/blob/master/pics/github_ar30_gcin.png" />
 
