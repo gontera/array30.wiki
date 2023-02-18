@@ -4,7 +4,7 @@
 # 下載行列30 輸入法鍵碼表
 請至本站的 [OpenVanilla 行列輸入法鍵碼表頁面](https://github.com/gontera/array30/tree/master/OpenVanilla)下載。（如圖 1）
 
-![github array30](https://github.com/gontera/array30/blob/master/pics/ov_ar30.png)
+<img width="750" src="https://github.com/gontera/array30/blob/master/pics/ov_ar30.png" />
 
 ▲圖 1：行列30鍵碼表的下載頁面
 
@@ -20,10 +20,10 @@
 1. 打開 /Contents/Resources/Array/，覆蓋檔案夾中相同檔名的檔案。（如圖 3）
 1. 登出再登入，即可套用新版的鍵碼表。
 
-![OV in ~/Library](https://github.com/gontera/array30/blob/master/pics/ov_contents.png)
+<img width="750" src="https://github.com/gontera/array30/blob/master/pics/ov_contents.png" />
 
 ▲圖 2：OpenVanilla app 所在位置
 
-![以新版 array30.cin 覆蓋原有的同名檔案](https://github.com/gontera/array30/blob/master/pics/ov_ar30_replace.png)
+<img width="750" src="https://github.com/gontera/array30/blob/master/pics/ov_ar30_replace.png" />
 
 ▲圖3：以新版 array30.cin 覆蓋同名的檔案
