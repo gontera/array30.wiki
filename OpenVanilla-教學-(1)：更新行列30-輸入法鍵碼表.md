@@ -17,7 +17,7 @@
 
 # 更新輸入法鍵碼表
 1. OpenVanilla 執行檔位於 ~/資源庫/Input Methods/OpenVanilla.app 中，請以 Finder 找到它後，以滑鼠右鍵點擊並選擇「顯示套件內容」。（如圖 2）
-1. 打開 /Contents/Resources/Array/，覆蓋檔案夾中相同檔名的檔案。（如圖 3）
+1. 打開 /Contents/Resources/DataTables/Array/，覆蓋檔案夾中相同檔名的檔案。（如圖 3）
 1. 登出再登入，即可套用新版的鍵碼表。
 
 <img width="750" src="https://github.com/gontera/array30/blob/master/pics/ov_contents.png" />
