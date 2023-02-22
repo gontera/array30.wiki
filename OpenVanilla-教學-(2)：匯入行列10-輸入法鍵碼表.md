@@ -23,7 +23,7 @@
 如果您使用右側具有數字鍵盤的標準大鍵盤，可參考這一節的步驟，使行列10 完全使用數字鍵盤輸入文字，將會有最完整的使用體驗。
 
 1. 使用任一款文字編輯器（如「文字編輯」或 BBEdit 等）開啟 ~/資源庫/Preferences/org.openvanilla.OVIMTableBased.array10c.plist。
-1. 找出 OnlyUseNumPadNumbersForRadicals 字串，將其下一列的 < false/> 改為 < true/>（如圖 3），存檔後請重新開機。
+1. 找出 `OnlyUseNumPadNumbersForRadicals` 字串，將其下一列的 `<false/>` 改為 `<true/>`（如圖 3），存檔後請重新開機。
 1. 接下來，您便能使用右側的數字鍵盤打行列10 了，輸入完字根碼，可按下數字鍵盤右下角的 Enter 上字。
 
 ![修改 plist](https://github.com/gontera/array30/blob/master/pics/ov_plist_edit.png)
