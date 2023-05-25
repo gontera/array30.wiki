@@ -1,0 +1,16 @@
+ibus-array 是筆者推薦使用的 Linux 行列輸入法軟體。截至目前為止，ibus-array 的最近版本 (0.2.2) 尚未引入行列30 最新版本的 v2023-1.0 鍵碼表，藉由本篇文件，將為大家說明自行更新 ibus-array 的資料庫檔 (array.db) 的方法。
+
+# 找出 array.db 檔案的路徑
+以 Fedora Linux 為例，ibus-array 的資料庫檔 array.db 係位於 `/usr/share/ibus-array/tables` 檔案夾中，這個路徑可能依據您使用的 Linux 發行版本而有所差異，您必須自行找出該檔案在您 Linux 系統中的真實路徑，請將找到的路徑記下，以備稍後使用。
+
+# 下載新版本 array.db
+感謝網友 ray2501 已經為大家製作好遵循 v2023-1.0 最新版鍵碼表規格的行列30 資料庫檔 array.db，並已貢獻給 github ibus-array 專案。新版 array.db 的下載網址為 [https://github.com/lexical/ibus-array/blob/master/data/array.db](https://github.com/lexical/ibus-array/blob/master/data/array.db)。
+
+# 更新 array.db
+打開「終端機」輸入：
+
+`sudo cp array.db /usr/share/ibus-array/tables/array.db`
+
+覆蓋原有的 array.db 之後，你的 ibus-array 就立即能夠套用 v2023-1.0 新版的鍵碼表（免登出再登入）。如果您的 array.db 並非位於 `/usr/share/ibus-array/tables`，則請在上述的終端機指令中替換 array.db 資料庫檔案的真實路徑，也就是輸入：
+
+`sudo cp array.db /資料庫檔案的真實路徑/array.db`
