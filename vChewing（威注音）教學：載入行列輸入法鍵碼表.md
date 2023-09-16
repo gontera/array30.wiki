@@ -5,13 +5,18 @@
 2. 自[威注音官網](https://vchewing.github.io/)下載威注音安裝檔，並請安裝威注音主程式。
 
 # 設定說明
-1. 請進入「威注音偏好設定」的「磁帶設定」頁籤，將先前下載的 cin2 格式鍵碼表載入（如圖1）。
-2. 在威注音選單中，只勾選「模擬逐字選字輸入」一項（其他不建議打勾，如圖2），便能啟用行列輸入法。
+1. 載入行列輸入法表格：請進入「威注音偏好設定」的「磁帶設定」頁籤，將先前下載的 cin2 格式鍵碼表載入（如圖 1）。
+1. 設定行列簡碼的選字鍵：載入行列輸入法表格後，請接著進入「選字設定」頁籤，以鍵盤輸入的方式，將「選字鍵」變更為「1234567890」（如圖 2）。
+1. 在威注音的輸入法選單中，只勾選「模擬逐字選字輸入」一項（其他不建議打勾，如圖 3），完工！
 
-![](https://github.com/gontera/array30/blob/a44d996b358433bb0c2a7fb1b96a0377fbfdeb98/pics/vChewing_pref.png)
+![](https://github.com/gontera/array30/blob/master/pics/vChewing_pref1.png?raw=true)
 
 ▲圖 1：威注音的「磁帶設定」偏好設定
 
-![](https://github.com/gontera/array30/blob/a44d996b358433bb0c2a7fb1b96a0377fbfdeb98/pics/vChewing_menu.png)
+![](https://github.com/gontera/array30/blob/master/pics/vChewing_pref2.png?raw=true)
 
-▲圖 2：威注音的輸入法選單
+▲圖 2：威注音的「選字設定」偏好設定
+
+![](https://github.com/gontera/array30/blob/master/pics/vChewing_menu.png?raw=true)
+
+▲圖 3：威注音的輸入法選單
