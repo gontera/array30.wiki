@@ -1,9 +1,9 @@
 # 前言
 LIME 雖年久失修且已自 Google Play 商店下架，但它仍然是受到眾多本社團成員堅實擁護的安卓 (Android) 平台行列輸入法軟體 app。因為在 LIME 最終版本釋出後，本人仍持續維護行列鍵碼表並不時釋出新版，所以你若想套用這些新版鍵碼表到您的手機上，就必須自行匯入，而這就是本篇教學的目的。
 
-因為 LIME apk 已無法安裝於 Android 15 系統及其後繼版本，網友 plateaukao 依據 LIME 釋出的原始碼，將其功能予以簡化後，改作為 [Sweet LIME](https://github.com/plateaukao/sweetlime)。本篇教學介紹在 LIME 匯入行列鍵碼表的方法，在 Sweet LIME 上同樣適用。
-
 本人已徵得 LIME 作者同意，將 LIME 最後一個版本（版號 v5.2.4-530）備份於[本人的 github 頁面](https://github.com/gontera/LIME-IME)。我在 Android 13 測試使用 LIME，功能雖大致正常，但建議在本站下載最新版的行列30 及行列10 鍵碼表；當您匯入取代內建於 LIME 的舊版鍵碼表後，將可享用最新的字集支援。
+
+此外，因為 LIME apk 已無法安裝於 Android 15 系統及其後繼版本，網友 plateaukao 依據 LIME 釋出的原始碼，將其功能予以簡化後，改作為 [Sweet LIME](https://github.com/plateaukao/sweetlime)。本篇教學介紹在 LIME 匯入行列鍵碼表的方法，在 Sweet LIME 上同樣適用。
 
 # 選擇鍵碼表的版本
 本人所製作的行列30 鍵碼表區分為兩個版本：標準版 (array30-regular) 及大字集版 (array30-big)；行列10 鍵碼表區分為三個版本：標準版 (array10a)、大字集版 (array10b) 及全字集版 (array10c)，其差異僅在於蒐錄的字集範圍（也就是支援的總字數）不同。
