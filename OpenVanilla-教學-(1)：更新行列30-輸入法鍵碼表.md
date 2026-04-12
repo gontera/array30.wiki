@@ -13,7 +13,7 @@
   * array-special.cin：特別碼表格。
   * array30.cin：行列30 輸入法鍵碼表。
 
-以目前最新的 v2023-1.0 版本為例，鍵碼表檔名為 array30-OpenVanilla-big-v2023-1.0-20230211.cin。請於下載後，將它重新命名為 array30.cin。同理，如日後一、二級簡碼或特別碼表格有更新時，也請將它們下載到電腦中，並分別更名為 array-shortcode.cin 及 array-special.cin。
+以目前最新的 v2026-1.02 版本為例，鍵碼表檔名為 array30-OpenVanilla-big-v2026-1.02-20260407.cin。請於下載後，將它重新命名為 array30.cin。同理，如日後一、二級簡碼或特別碼表格有更新時，也請將它們下載到電腦中，並分別更名為 array-shortcode.cin 及 array-special.cin。
 
 # 更新輸入法鍵碼表
 1. OpenVanilla 執行檔位於 ~/資源庫/Input Methods/OpenVanilla.app 中，請以 Finder 找到它後，以滑鼠右鍵點擊並選擇「顯示套件內容」。（如圖 2）
