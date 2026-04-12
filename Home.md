@@ -13,7 +13,7 @@
 
 > 行列輸入法的方法本身和對照表是免費授權的，就像倉頡、注音一樣，每一家廠商都可以植入系統，我們也歡迎寫電腦書及CAI的作者將行列納入成為其中的一部份。
 
-為推廣行列輸入法，本人業依據行列輸入法官方釋出的對照表轉製為完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G 且相容於 Unicode 14.0 的 .cin 輸入法鍵碼表格，並已先後獲得 [OpenVanilla](https://openvanilla.org/)、[gcin](https://hyperrate.com/dir.php?eid=67)、[LIME](https://github.com/gontera/LIME-IME)、[DIME](https://github.com/jrywu/DIME) 及 [OkidoKey/Frankie](https://creativecrap.com/app/okidokey.html) 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
+為推廣行列輸入法，本人業依據行列輸入法官方釋出的對照表轉製為完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G/H/I/J 且相容於 Unicode 17.0 的 .cin 輸入法鍵碼表格，並已先後獲得 [OpenVanilla](https://openvanilla.org/)、[gcin](https://hyperrate.com/dir.php?eid=67)、[LIME](https://github.com/gontera/LIME-IME)、[DIME](https://github.com/jrywu/DIME)、[OkidoKey/Frankie](https://creativecrap.com/app/okidokey.html)、[ibus-array](https://github.com/lexical/ibus-array) 及 [fcitx5-array](https://github.com/ray2501/fcitx5-array) 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
 
 # 行列 30 鍵版、10 鍵版及 40 鍵版
 目前為止，行列輸入法依據輸入文字使用的字鍵數，區分為 30 鍵版、10 鍵版及 40 鍵版共 3 個版本，簡略說明如下：
