@@ -28,6 +28,6 @@
 * [行列教室](https://www.facebook.com/notes/335303977574152/)，這是官版的行列輸入法教學文件（摘自「行列輸入法的家」Facebook 粉絲團）。
 * [行列輸入法的家（社團）](https://www.facebook.com/groups/517104371955479)，行列輸入法官方 Facebook 社團，與行列輸入法相關的意見、使用/學習心得以及有關問題都可張貼於此處，將有同好熱心回應。
 * [FISH UP 行列查碼](https://array30.misterfishup.com/)，為網友 FISH UP 製作，除詳盡解說行列輸入法解碼原理及示例等教學外，尚提供實用的打字練習專區（含中文打字速度測試）及行列輸入法查碼等功能。無論您是行列輸入法的初學者或是有經驗的用戶，都是一定要進來參考的超讚網站。
-* [vamst.com 范姆斯特的中文輸入法專區](https://vamst.com/category/chineseinputmethod/)，網主是行列輸入法的資深使用者，站內有多篇對於行列輸入法各個字根的介紹短文，特別值得行列初學者或是想溫故知新的行列使用者們參考。
+* [vamst.com 范姆斯特的中文輸入法專區](https://vamst.com/category/chineseinputmethod/)，網主是行列輸入法的資深使用者，站內有多篇對於行列輸入法各個字根的介紹短文，特別值得行列初學者或是想溫故知新的行列使用者們參考。此外，范姆斯特也提供 YouTube 頻道的教學影片系列：[字根運用介紹](https://www.youtube.com/playlist?list=PLLeU2lcvlsLEgL0EjmAX77XS_yA0CQ07P)、[行列 30 拆字講解](https://www.youtube.com/playlist?list=PLLeU2lcvlsLHO_0rQhQ647Jue8I3aUMCk)。
 * [行列小站](http://www.array30.com/)，歷史悠久的老牌行列輸入法推廣網站。
 * [PTT 實業坊 Array 看板](https://www.ptt.cc/bbs/Array/index.html)，PTT BBS 的行列貼文板。
