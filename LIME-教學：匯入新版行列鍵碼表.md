@@ -14,7 +14,21 @@ LIME（萊姆輸入法）應該是目前 Android 平台最受歡迎的輸入法�
 * 行列30 (v2026-1.0)：[https://github.com/gontera/array30/tree/master/LIME](https://github.com/gontera/array30/tree/master/LIME)。標準版檔名為 array30-LIME-regular-v2026-1.0-20260623.lime，大字集版檔名為 array30-LIME-big-v2026-1.0-20260623.lime。
 * 行列10 (v2023-1.0)：[https://github.com/gontera/array10/tree/master/LIME](https://github.com/gontera/array10/tree/master/LIME)。標準版檔名為 array10a-v2023-1.0-20260614.lime、大字集版檔名為 array10b-v2023-1.0-20260614.lime、全字集版檔名為 array10c-v2023-1.0-20260614.lime）
 
-註：行列30 v2026-1.0 的標準版 (ar30reg) 與 行列10 的標準版 (array10a) 所蒐錄的字集範圍（字數）相同，支援字集皆至 **CJK Ext-A**；而行列30 的大字集版 (ar30big) 支援字集至 **CJK Ext-J**，行列10 v2023-1.0 的大字集版 (array10b) 及全字集版 (array10c) 支援字集分別至 **CJK Ext-B** 及 **CJK Ext-G**。
+為便於瞭解，特將行列10 及行列30 鍵碼表支援 Unicode CJK 字集範圍的情形，彙整如下表：
+
+|字集範圍|行列10 (v2023)|行列30 (v2026)|
+|-----|-----|-----|
+|Unicode CJK|array10a/b/c|ar30reg/ar30big|
+|CJK Ext-A|array10a/b/c|ar30reg/ar30big|
+|CJK Ext-B|array10b/c|ar30big|
+|CJK Ext-C|array10c|ar30big|
+|CJK Ext-D|array10c|ar30big|
+|CJK Ext-E|array10c|ar30big|
+|CJK Ext-F|array10c|ar30big|
+|CJK Ext-G|array10c|ar30big|
+|CJK Ext-H|-|ar30big|
+|CJK Ext-I|-|ar30big|
+|CJK Ext-J|-|ar30big|
 
 # 匯入步驟
 
