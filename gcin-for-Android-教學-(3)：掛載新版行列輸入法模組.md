@@ -29,8 +29,8 @@
 
 |字集範圍|行列10 (v2023)|行列30 (v2026)|
 |-----|-----|-----|
-|Unicode CJK|array10a/b/c|ar30/ar30-big|
-|CJK Ext-A|array10a/b/c|ar30/ar30-big|
+|Unicode CJK|array10a/b/c|ar30-regular/ar30-big|
+|CJK Ext-A|array10a/b/c|ar30-regular/ar30-big|
 |CJK Ext-B|array10b/c|ar30-big|
 |CJK Ext-C|array10c|ar30-big|
 |CJK Ext-D|array10c|ar30-big|
@@ -41,7 +41,7 @@
 |CJK Ext-I|-|ar30-big|
 |CJK Ext-J|-|ar30-big|
 
-（註：有關 Unicode 中日韓漢字進一步的資訊，可參考[維基百科的說明](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) ）
+（註：有關 Unicode 中日韓漢字進一步的資訊，可參考[維基百科的說明](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97)）
 
 # 匯入 gcin
 在這個例子中，我以標準版的行列30 輸入法模組為例進行示範（檔名為 ar30-regular-v2026-1.0-20260329.gtab），請下載輸入法模組並將它傳入手機裡，再進行下列步驟：
