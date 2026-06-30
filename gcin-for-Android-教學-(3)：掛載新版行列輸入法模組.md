@@ -25,6 +25,22 @@
 * 大字集版 (array10b)：除了標準版的內容外，並增加收錄 CJK Ext-B。
 * 全字集版 (array10c)：除了大字集版的內容外，並增加收錄 CJK Ext-C/D/E/F/G。除非有特殊需求，否則不建議匯入手機使用。
 
+為便於瞭解，特將行列10 及行列30 鍵碼表支援 Unicode CJK 字集範圍的情形，彙整如下表：
+
+|字集範圍|行列10 (v2023)|行列30 (v2026)|
+|-----|-----|-----|
+|Unicode CJK|array10a/b/c|ar30/ar30-big|
+|CJK Ext-A|array10a/b/c|ar30/ar30-big|
+|CJK Ext-B|array10b/c|ar30-big|
+|CJK Ext-C|array10c|ar30-big|
+|CJK Ext-D|array10c|ar30-big|
+|CJK Ext-E|array10c|ar30-big|
+|CJK Ext-F|array10c|ar30-big|
+|CJK Ext-G|array10c|ar30-big|
+|CJK Ext-H|-|ar30-big|
+|CJK Ext-I|-|ar30-big|
+|CJK Ext-J|-|ar30-big|
+
 （註：有關 Unicode 中日韓漢字進一步的資訊，可參考[維基百科的說明](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) ）
 
 # 匯入 gcin
