@@ -29,8 +29,8 @@
 
 |字集範圍|行列10 (v2023)|行列30 (v2026)|
 |-----|-----|-----|
-|Unicode CJK|array10a/b/c|ar30-regular/ar30-big|
-|CJK Ext-A|array10a/b/c|ar30-regular/ar30-big|
+|Unicode CJK|array10a/b/c|ar30-regular/big|
+|CJK Ext-A|array10a/b/c|ar30-regular/big|
 |CJK Ext-B|array10b/c|ar30-big|
 |CJK Ext-C|array10c|ar30-big|
 |CJK Ext-D|array10c|ar30-big|
