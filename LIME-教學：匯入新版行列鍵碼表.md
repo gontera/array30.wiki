@@ -1,5 +1,5 @@
 # 前言
-LIME（萊姆輸入法）應該是目前 Android 平台最受歡迎的輸入法軟體框架之一，透過匯入網路上可取得的輸入法鍵碼表 (.cin)，即能夠在智慧手機上實作各種輸入法。支援 Android 16 的 LIME 6.x 在歷時多年後，終於在 github 更新上架，請至 github 的 [LIME IME 計畫網頁](https://github.com/lime-ime/limeime)下載更新。目前 LIME 6.x 的行列30 及行列10 已分別內建本站提供的最新「標準版」鍵碼表 (array30-regular/array10a) 。惟如當使用者有擴充鍵碼表字集的需求，或是未來本站釋出鍵碼表更新時，請參考本篇文章自本站逕行下載鍵碼表匯入 LIME 使用。
+LIME（萊姆輸入法）應該是目前 Android 平台最受歡迎的輸入法軟體框架之一，透過匯入網路上可取得的輸入法鍵碼表 (.cin)，即能夠在智慧手機上實作各種輸入法。支援 Android 16 的 LIME 6.x 在歷時多年後，已同時在 [Google Play 商店](https://play.google.com/store/apps/details?id=org.limeime)、[蘋果 App Store](https://apps.apple.com/tw/app/id6784694460) 及 [github](https://github.com/lime-ime/limeime/releases) 同時上架。目前 LIME 6.x 的行列30 及行列10 已分別內建本站提供的最新「標準版」鍵碼表 (array30-regular/array10a) 。惟如當使用者有擴充鍵碼表字集的需求，或是未來本站釋出鍵碼表更新時，請參考本篇文章自本站逕行下載鍵碼表匯入 LIME 使用。
 
 # 選擇鍵碼表的版本
 本人所製作的行列30 鍵碼表區分為兩個版本：**標準版 (ar30reg)** 及**大字集版 (ar30big)**；行列10 鍵碼表區分為三個版本：**標準版 (array10a)**、**大字集版 (array10b)** 及**全字集版 (array10c)**，其差異僅在於蒐錄的字集範圍（也就是支援的總字數）不同。想查詢目前 LIME 載入的行列30/行列10 版本，請進入 LIME app 的「輸入法」頁籤，點選輸入法名稱（行列30/行列10）即可。
