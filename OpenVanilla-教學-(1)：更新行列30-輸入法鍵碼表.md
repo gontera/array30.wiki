@@ -9,15 +9,15 @@
 ▲圖 1：行列30鍵碼表的下載頁面
 
 檔名說明如下：
-  * array-shortcode.cin：一、二級簡碼表格。
-  * array-special.cin：特別碼表格。
-  * array30.cin：行列30 輸入法鍵碼表。
+  * `array-shortcode.cin`：一、二級簡碼表格。
+  * `array-special.cin`：特別碼表格。
+  * `array30-OpenVanilla-big.cin`：行列30 輸入法鍵碼表。
 
-以目前最新的 v2026-1.02 版本為例，鍵碼表檔名為 array30-OpenVanilla-big-v2026-1.02-20260407.cin。請於下載後，將它重新命名為 array30.cin。同理，如日後一、二級簡碼或特別碼表格有更新時，也請將它們下載到電腦中，並分別更名為 array-shortcode.cin 及 array-special.cin。
+請於下載 `array30-OpenVanilla-big.cin` 後，將它重新命名為 `array30.cin`；同理，如日後一、二級簡碼或特別碼表格有更新時，也請將它們下載到電腦中。
 
 # 更新輸入法鍵碼表
-1. OpenVanilla 執行檔位於 ~/資源庫/Input Methods/OpenVanilla.app 中，請以 Finder 找到它後，以滑鼠右鍵點擊並選擇「顯示套件內容」。（如圖 2）
-1. 打開 /Contents/Resources/DataTables/Array/，覆蓋檔案夾中相同名稱的檔案。（如圖 3）
+1. OpenVanilla 執行檔位於 `~/資源庫/Input Methods/OpenVanilla.app` 中，請以 Finder 找到它後，以滑鼠右鍵點擊並選擇「顯示套件內容」。（如圖 2）
+1. 打開 `/Contents/Resources/DataTables/Array/`，覆蓋檔案夾中相同名稱的檔案。（如圖 3）
 1. 登出再登入，即可套用新版的鍵碼表。
 
 <img width="750" src="https://github.com/gontera/array30/blob/master/pics/ov_contents.png" />
