@@ -11,7 +11,7 @@ LIME（萊姆輸入法）應該是目前 Android 平台最受歡迎的輸入法�
 **在一般場合下，只需下載標準版來匯入**；但若你需要完整的罕用字輸入範圍，則請下載大字集版。如果您選擇匯入大字版本到手機裡，因為手機內含的字型並未包含全數罕用字，以致於打字時會看到許多「〿」符號，這表示你的手機字型因為缺字，而使用「〿」符號來代替所對應的字。一旦您將在手機打好的文字貼到電腦上，應該就能完整顯示那些原本在手機上所無的字。
 
 # 新版鍵碼表的下載網址
-* 行列30 (v2026-1.1)：[https://github.com/gontera/array30/tree/master/LIME](https://github.com/gontera/array30/tree/master/LIME)。標準版檔名為 `array30-regular.lime`，大字集版檔名為 `array30-big.lime`。
+* 行列30 (v2026-1.11)：[https://github.com/gontera/array30/tree/master/LIME](https://github.com/gontera/array30/tree/master/LIME)。標準版檔名為 `array30-regular.lime`，大字集版檔名為 `array30-big.lime`。
 * 行列10 (v2023-1.0)：[https://github.com/gontera/array10/tree/master/LIME](https://github.com/gontera/array10/tree/master/LIME)。標準版檔名為 `array10a-v2023-1.0-20260614.lime`、大字集版檔名為 `array10b-v2023-1.0-20260614.lime`、全字集版檔名為 `array10c-v2023-1.0-20260614.lime`）
 
 為便於瞭解，特將行列10 及行列30 鍵碼表支援 Unicode CJK 字集範圍的情形，彙整如下表：
