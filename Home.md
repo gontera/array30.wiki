@@ -13,11 +13,11 @@
 
 > 行列輸入法的方法本身和對照表是免費授權的，就像倉頡、注音一樣，每一家廠商都可以植入系統，我們也歡迎寫電腦書及CAI的作者將行列納入成為其中的一部份。
 
-為推廣行列輸入法，本人業依據行列輸入法官方釋出的對照表轉製為完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G/H/I/J 且相容於 Unicode 18.0 的 .cin 輸入法鍵碼表格，並已先後獲得 [OpenVanilla](https://openvanilla.org/)、[gcin](https://hyperrate.com/dir.php?eid=67)、[LIME](https://github.com/gontera/LIME-IME)、[DIME](https://github.com/jrywu/DIME)、[OkidoKey/Frankie](https://creativecrap.com/app/okidokey.html)、[ibus-array](https://github.com/lexical/ibus-array) 及 [fcitx5-array](https://github.com/ray2501/fcitx5-array) 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
+為推廣行列輸入法，本人接受廖明德先生的遺願，以行列輸入法官方釋出的對照表為基礎，持續維護行列輸入法，完成轉製完整支援[中日韓統一表意文字](https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%97%A5%E9%9F%93%E7%B5%B1%E4%B8%80%E8%A1%A8%E6%84%8F%E6%96%87%E5%AD%97) (CJK Unified Ideographs) Ext-A/B/C/D/E/F/G/H/I/J 且相容於 Unicode 18.0 的 .cin 輸入法鍵碼表格；有關成果皆延續廖先生的公開作法，無償授權提供公眾使用。本站提供的行列輸入法鍵碼表已先後獲得 [OpenVanilla](https://openvanilla.org/)、[gcin](https://hyperrate.com/dir.php?eid=67)、[LIME](https://github.com/gontera/LIME-IME)、[DIME](https://github.com/jrywu/DIME)、[OkidoKey](https://creativecrap.com/app/okidokey.html)、[ibus-array](https://github.com/lexical/ibus-array) 及 [fcitx5-array](https://github.com/ray2501/fcitx5-array) 等多個知名的行列輸入法軟體採用，做為內建於其產品的輸入法；惟因上述輸入法軟體更版速度快慢不一，如果您想要搶鮮體驗行列輸入法的最新功能，歡迎參考本 Wiki 提供的教學文件，您將會瞭解新版鍵碼表如何匯入您輸入法軟體的方式。
 
 # 行列 30 鍵版、10 鍵版及 40 鍵版
-目前為止，行列輸入法依據輸入文字使用的字鍵數，區分為 30 鍵版、10 鍵版及 40 鍵版共 3 個版本，簡略說明如下：
-* **30 鍵版（行列30）**：為目前主要流通的行列輸入法版本。使用標準美式英文鍵盤 26 個字母及 ; , . / 合計 30 個字根鍵位進行輸入，此亦為行列輸入法官方**推薦使用**的版本。
+目前為止，行列輸入法依據輸入文字使用的字鍵數，區分為 30 鍵版、10 鍵版及 40 鍵版共 3 個形式，簡略說明如下：
+* **30 鍵版（行列30）**：為目前主要流通的行列輸入法形式。使用標準美式英文鍵盤 26 個字母及 ; , . / 合計 30 個字根鍵位進行輸入，此亦為行列輸入法官方**推薦使用**的形式。
 * **10 鍵版（行列10）**：是行列30 的變形，其使用字根及拆碼原理與行列30 相同，但輸入漢字時是直接使用數字型式的「字根碼」，所以**特別適合在智慧手機的數字鍵盤上使用**。有關行列30及行列10的差異，可參考[此處](https://github.com/gontera/array10/wiki)說明。
 * **40 鍵版（行列40）**：為第一代的行列輸入法，使用標準英式英文鍵盤的數字鍵 (0-9)、26 個字母及 ; , . / 合計 40 個字根鍵位進行輸入，其字根定義與當今流通的行列30及行列10亦有所不同；行列輸入法官方目前已不再支援行列40，亦不再維護行列40 鍵碼表。
 
